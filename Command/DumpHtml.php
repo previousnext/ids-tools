@@ -373,6 +373,14 @@ final class DumpHtml extends Command {
     // Not 100% sure this works.
     $driver->manage()->window()->setSize(new WebDriverDimension($scenario->viewPortWidth ?? $w, $scenario->viewPortHeight ?? $h));
     $driver->get($requestUrl);
+    // The WebDriver session is reused across scenarios, so the pointer can rest
+    // over an element and screenshot its :hover state. Disabling pointer events
+    // means :hover never matches.
+    $driver->executeScript(<<<'JS'
+      const style = document.createElement('style');
+      style.textContent = '#pinto-ace-screenshot-area, #pinto-ace-screenshot-area * { pointer-events: none !important; }';
+      document.head.appendChild(style);
+      JS);
     $io->writeln('Taking screenshot...');
     $screenshotArea = $driver->findElement(WebDriverBy::id('pinto-ace-screenshot-area'));
     // Common reason for this failing is there is no data to screenshot, i.e, a bad template problem.
