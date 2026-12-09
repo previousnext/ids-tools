@@ -12,7 +12,7 @@ use Symfony\Component\DependencyInjection\ContainerBuilder;
  */
 final class IdsCompilerPass implements CompilerPassInterface {
 
-  public const PRIMARY_LISTS = 'ids-tools.primary_lists';
+  public const string PRIMARY_LISTS = 'ids-tools.primary_lists';
 
   public function process(ContainerBuilder $container): void {
     if (FALSE === $container->hasParameter('ids.design_system')) {

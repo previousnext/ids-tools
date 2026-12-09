@@ -51,9 +51,9 @@ final class DumpHtml extends Command {
    * above ~30 megapixels but not at ~13 megapixels; this sits comfortably
    * below that crash point.
    */
-  protected const VISREG_PIXEL_WARNING_THRESHOLD = 20_000_000;
+  protected const int VISREG_PIXEL_WARNING_THRESHOLD = 20_000_000;
 
-  protected const IDE_LAUNCH = [
+  protected const array IDE_LAUNCH = [
     'emacs' => 'emacs://open?url=file://%s&line=%s',
     'macvim' => 'mvim://open?url=file://%s&line=%s',
     'phpstorm' => 'phpstorm://open?file=%s&line=%s',

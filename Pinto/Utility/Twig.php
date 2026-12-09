@@ -9,6 +9,6 @@ namespace PreviousNext\IdsTools\Pinto\Utility;
  */
 final class Twig {
 
-  public const NAMESPACE = 'ids-tools';
+  public const string NAMESPACE = 'ids-tools';
 
 }

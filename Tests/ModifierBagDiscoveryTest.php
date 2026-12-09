@@ -21,7 +21,7 @@ final class ModifierBagDiscoveryTest extends TestCase {
   /**
    * Alias so we don't need to make the original public.
    */
-  private const MODIFIER_LOOKUP_SERVICE = '.modifier_lookup';
+  private const string MODIFIER_LOOKUP_SERVICE = '.modifier_lookup';
 
   /**
    * Checks the discovered modifiers for an object class.

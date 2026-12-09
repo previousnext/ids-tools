@@ -21,7 +21,7 @@ final class CollectionGenericsTest extends TestCase {
   /**
    * Alias so we don't need to make the original public.
    */
-  private const COLLECTION_GENERICS_SERVICE = '.collection_generics';
+  private const string COLLECTION_GENERICS_SERVICE = '.collection_generics';
 
   private static Reflector $reflector;
 
